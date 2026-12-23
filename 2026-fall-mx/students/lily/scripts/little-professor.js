@@ -269,7 +269,7 @@ function nextQuestion() {
         number2 = randomInteger(low, high);
         answer = randomInteger(low, high);
         number1 = number2 * answer;
-    }
+    }6
 
     display.number1.textContent = number1;
     display.number2.textContent = number2;
